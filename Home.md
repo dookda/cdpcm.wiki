@@ -50,3 +50,7 @@ SELECT gis_prov.pv_th, gis_prov.geom, SUM(total)
 	LEFT JOIN gis_prov ON tmp.prov = gis_prov.pv_th
 	GROUP BY tmp.prov,gis_prov.pv_th, gis_prov.geom		
 
+SELECT gis_prov.pv_th, gis_prov.geom, SUM(total) 
+FROM tmp 
+INNER JOIN gis_prov ON tmp.prov = gis_prov.pv_th
+GROUP BY tmp.prov,gis_prov.pv_th, gis_prov.geom
